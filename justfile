@@ -1,5 +1,7 @@
 set shell := ["zsh", "-cu"]
 
+cachix-cache := "blackfan321"
+
 [private]
 default:
     @just --choose
@@ -55,3 +57,9 @@ prek-uninstall:
 [group('prek')]
 prek-run:
     nix develop -c prek run --all-files
+
+[group('cachix')]
+cachix-push:
+    nix path-info -r /run/current-system \
+        | fzf --delimiter='-' --with-nth=2.. \
+        | xargs -r cachix push {{cachix-cache}}

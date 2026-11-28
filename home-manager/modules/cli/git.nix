@@ -35,6 +35,8 @@ in
           user.email = ugsk.email;
           user.signingKey = ugsk.signingKey;
           core.sshCommand = "ssh -i ~/.ssh/ugsk";
+          http.proxy = "";
+          https.proxy = "";
         };
       }
       {

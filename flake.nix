@@ -66,7 +66,7 @@
       inputs.home-manager.follows = "home-manager";
     };
     sofka = {
-      url = "github:nklmilojevic/sofka?ref=v0.38.0";
+      url = "github:nklmilojevic/sofka?ref=v0.40.0";
       # don't follow nixpkgs to use the cache
       inputs.home-manager.follows = "home-manager";
     };
@@ -83,22 +83,23 @@
       inputs.git-hooks.follows = "git-hooks";
       inputs.import-tree.follows = "import-tree";
     };
-    voxcribe = {
-      url = "git+ssh://git@gitea.apollo-kitten.space:359/voxcribe/voxcribe.git?ref=refs/tags/v0.5.0";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.flake-parts.follows = "flake-parts";
-      inputs.git-hooks.follows = "git-hooks";
-      inputs.import-tree.follows = "import-tree";
-    };
     hex = {
-      url = "github:anomalyco/hex?ref=v3.4.0";
+      url = "github:anomalyco/hex?ref=v3.5.2";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
+    };
+    radar = {
+      url = "github:michnicki/radar-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    nautilus-open-in-zed = {
+      url = "github:hrbtk/nautilus-open-in-zed";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     # ── my own flakes ──
     express-messenger = {
-      url = "github:blackfan321/express-messenger-nix?ref=3.77.74";
+      url = "github:blackfan321/express-messenger-nix?ref=3.78.62";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-parts.follows = "flake-parts";
       inputs.git-hooks.follows = "git-hooks";
@@ -126,10 +127,6 @@
     };
     text-extractor-ocr = {
       url = "github:blackfan321/text-extractor-ocr-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    nautilus-open-in-zed = {
-      url = "github:blackfan321/nautilus-open-in-zed";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

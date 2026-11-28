@@ -20,5 +20,6 @@
     onefetch
     mcp-nixos
     betterleaks
+    cachix
   ];
 }

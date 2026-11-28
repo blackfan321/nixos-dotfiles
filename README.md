@@ -42,7 +42,6 @@ My personal flake for NixOS + Home Manager.
 - [`ktalk-nix`](https://github.com/blackfan321/ktalk-nix) - nix-packaging for [Kontur.Talk](https://kontur.ru/talk/)
 - [`steam-platform-stats`](https://github.com/blackfan321/steam-platform-stats) - my own fzf-powered CLI for browsing a Steam library with per-platform playtime stats
 - [`text-extractor-ocr-nix`](https://github.com/blackfan321/text-extractor-ocr-nix) - tesseract wrapper for [Text Extractor](https://github.com/Aditya190803/TextExtractor)
-- [`nautilus-open-in-zed`](https://github.com/blackfan321/nautilus-open-in-zed) - open files in Zed from Nautilus
 
 ---
 
