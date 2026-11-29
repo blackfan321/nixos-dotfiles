@@ -8,7 +8,7 @@
     package = pkgs.steam;
 
     extraCompatPackages = with pkgs; [
-      GE-Proton11-14
+      GE-Proton11-15
     ];
 
     protontricks = {

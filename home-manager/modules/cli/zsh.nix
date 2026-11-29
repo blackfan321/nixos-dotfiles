@@ -9,6 +9,7 @@
     autosuggestion.enable = true;
     syntaxHighlighting.enable = true;
     autocd = true;
+    defaultKeymap = "emacs";
 
     # TODO: add theming
 
@@ -47,8 +48,9 @@
     };
 
     initContent = ''
-      bindkey '^A' beginning-of-line
-      bindkey '^E' end-of-line
+      # Ctrl+Left/Right: word-wise movement (not bound by default)
+      bindkey '^[[1;5C' forward-word
+      bindkey '^[[1;5D' backward-word
 
       # zed-editor-fhs hides /etc/subuid so rootless podman breaks; escape via run0
       # --background= : no privilege tint (same as run0 alias)

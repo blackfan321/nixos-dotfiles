@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 let
-  defaultProton = "GE-Proton11-14";
+  defaultProton = "GE-Proton11-15";
   inherit (import ./_wrappers.nix { inherit pkgs; }) hdrHook;
 in
 {
