@@ -19,4 +19,13 @@
   };
 
   users.extraGroups.gamemode.members = [ username ];
+
+  security.polkit.extraConfig = ''
+    polkit.addRule(function(action, subject) {
+      if (subject.isInGroup("wheel") &&
+          action.id.indexOf("com.feralinteractive.GameMode.") == 0) {
+        return polkit.Result.YES;
+      }
+    });
+  '';
 }
