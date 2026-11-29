@@ -10,6 +10,8 @@
     };
   };
 
+  environment.sessionVariables.QT_QPA_PLATFORMTHEME = "xdgdesktopportal";
+
   environment.gnome.excludePackages = with pkgs; [
     epiphany
     decibels
