@@ -21,5 +21,6 @@
     mcp-nixos
     betterleaks
     cachix
+    kdePackages.ktouch
   ];
 }
