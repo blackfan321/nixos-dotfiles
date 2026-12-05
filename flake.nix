@@ -6,7 +6,7 @@
       url = "github:nixos/nixpkgs?ref=nixos-unstable";
     };
     detsys-nix = {
-      url = "github:DeterminateSystems/nix-src?ref=v3.24.3";
+      url = "github:DeterminateSystems/nix-src?ref=v3.24.5";
     };
     flake-parts = {
       url = "github:hercules-ci/flake-parts";
@@ -66,7 +66,7 @@
       inputs.home-manager.follows = "home-manager";
     };
     sofka = {
-      url = "github:nklmilojevic/sofka?ref=v0.41.0";
+      url = "github:nklmilojevic/sofka?ref=v0.42.0";
       # don't follow nixpkgs to use the cache
       inputs.home-manager.follows = "home-manager";
     };
@@ -84,8 +84,8 @@
       inputs.import-tree.follows = "import-tree";
     };
     hex = {
-      url = "github:anomalyco/hex?ref=v3.5.2";
-      inputs.nixpkgs.follows = "nixpkgs";
+      url = "github:anomalyco/hex?ref=v3.6.1";
+      # don't follow nixpkgs to provide the cache
       inputs.home-manager.follows = "home-manager";
     };
     radar = {

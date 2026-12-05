@@ -2,6 +2,6 @@
   programs.steam.config = {
     enable = true;
     onSteamRunning = "close";
-    defaultCompatTool = "GE-Proton11-15";
+    defaultCompatTool = "GE-Proton11-16";
   };
 }

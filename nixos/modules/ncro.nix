@@ -27,6 +27,17 @@
           public_key = "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=";
         }
         {
+          # my own builds fed by cachix-watch-store-agent
+          url = "https://blackfan321.cachix.org";
+          priority = 22;
+          public_keys = [
+            "blackfan321.cachix.org-1:da/P9ufTkaVQykrqU3J+KJcYYmDn8xJkMNyYZBxcFFo="
+            "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+            "nkl-sofka.cachix.org-1:hLg9frFNJynrxe7SSBb/p6pbawlpZmG10bw+wLsTufw="
+            "wfetch.cachix.org-1:lFMD3l0uT/M4+WwqUXpmPAm2kvEH5xFGeIld1av0kus="
+          ];
+        }
+        {
           # Determinate Nix
           url = "https://install.determinate.systems";
           priority = 25;
@@ -56,12 +67,6 @@
           priority = 45;
           public_key = "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ=";
         }
-        # {
-        #   # CachyOS kernel (backup mirror)
-        #   url = "https://cache.xinux.uz";
-        #   priority = 50;
-        #   public_key = "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ=";
-        # }
       ];
     };
   };
@@ -69,5 +74,10 @@
   nix.settings = {
     substituters = lib.mkForce [ "http://127.0.0.1:7777" ];
     trusted-substituters = lib.mkForce [ "http://127.0.0.1:7777" ];
+  };
+
+  systemd.services.ncro.environment = {
+    http_proxy = "http://127.0.0.1:2080";
+    https_proxy = "http://127.0.0.1:2080";
   };
 }
