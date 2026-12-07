@@ -66,7 +66,7 @@
       inputs.home-manager.follows = "home-manager";
     };
     sofka = {
-      url = "github:nklmilojevic/sofka?ref=v0.42.0";
+      url = "github:nklmilojevic/sofka?ref=v0.42.1";
       # don't follow nixpkgs to use the cache
       inputs.home-manager.follows = "home-manager";
     };
@@ -85,7 +85,7 @@
     };
     hex = {
       url = "github:anomalyco/hex?ref=v3.6.1";
-      # don't follow nixpkgs to provide the cache
+      inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
     radar = {
