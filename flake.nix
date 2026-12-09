@@ -66,7 +66,7 @@
       inputs.home-manager.follows = "home-manager";
     };
     sofka = {
-      url = "github:nklmilojevic/sofka?ref=v0.42.1";
+      url = "github:nklmilojevic/sofka?ref=v0.42.2";
       # don't follow nixpkgs to use the cache
       inputs.home-manager.follows = "home-manager";
     };
@@ -84,7 +84,7 @@
       inputs.import-tree.follows = "import-tree";
     };
     hex = {
-      url = "github:anomalyco/hex?ref=v3.6.1";
+      url = "github:anomalyco/hex?ref=v3.7.0";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
@@ -99,7 +99,7 @@
 
     # ── my own flakes ──
     express-messenger = {
-      url = "github:blackfan321/express-messenger-nix?ref=3.78.62";
+      url = "github:blackfan321/express-messenger-nix?ref=3.79.80";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-parts.follows = "flake-parts";
       inputs.git-hooks.follows = "git-hooks";
