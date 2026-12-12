@@ -3,7 +3,7 @@
 {
   # CachyOS patch: PPD switches scx_loader modes on GNOME power profile change
   # https://github.com/CachyOS/CachyOS-PKGBUILDS/tree/master/power-profiles-daemon
-  flake.overlays.ppd = _final: prev: {
+  flake.overlays.ppd = _: prev: {
     power-profiles-daemon = prev.power-profiles-daemon.overrideAttrs (old: {
       patches = (old.patches or [ ]) ++ [ "${self}/patches/scx-loader-mode-switching.patch" ];
     });

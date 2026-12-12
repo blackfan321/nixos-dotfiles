@@ -16,13 +16,15 @@ let
   };
 in
 {
+  flake-file.inputs.steam-platform-stats = {
+    url = "github:blackfan321/steam-platform-stats?ref=main";
+    inputs.nixpkgs.follows = "nixpkgs";
+    inputs.flake-parts.follows = "flake-parts";
+    inputs.git-hooks.follows = "git-hooks";
+  };
+
   flake.homeModules.sps =
-    {
-      inputs,
-      system,
-      pkgs,
-      ...
-    }:
+    { inputs, system, pkgs, ... }:
     {
       home.packages = [
         inputs.steam-platform-stats.packages.${system}.steam-platform-stats

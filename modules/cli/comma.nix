@@ -1,6 +1,11 @@
 { inputs, ... }:
 
 {
+  flake-file.inputs.nix-index-database = { ... }: {
+    url = "github:nix-community/nix-index-database";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
+
   # use detsys nix instead of vanilla one
   flake.overlays.comma = _final: prev: {
     comma = prev.comma.override {

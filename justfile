@@ -26,6 +26,11 @@ update:
 check-for-releases:
     nix-update-git --update flake.nix
 
+[group('flake')]
+generate-flake:
+    nix run .#write-flake
+    git diff --stat flake.lock
+
 [group('nh')]
 switch: _add-label
     nh os switch

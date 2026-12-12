@@ -1,8 +1,10 @@
 {
-  flake.nixosModules.fstrim = { ... }: {
-    services.fstrim = {
-      enable = true;
-      interval = "weekly";
+  flake.nixosModules.fstrim =
+    { ... }:
+    {
+      services.fstrim = {
+        enable = true;
+        interval = "weekly";
+      };
     };
-  };
 }

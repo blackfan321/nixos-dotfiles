@@ -1,15 +1,13 @@
 {
   flake.homeModules.git =
-    {
-      self,
-      pkgs,
-      ...
-    }:
+    { self, pkgs, ... }:
     let
       personal = import "${self}/secrets/git/personal.nix";
       ugsk = import "${self}/secrets/git/ugsk.nix";
     in
     {
+      programs.zsh.shellAliases.g = "git";
+
       programs.git = {
         enable = true;
         package = pkgs.gitFull;

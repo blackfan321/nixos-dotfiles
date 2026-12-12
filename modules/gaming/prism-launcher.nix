@@ -1,6 +1,11 @@
 { inputs, ... }:
 
 {
+  flake-file.inputs.prism-launcher = { ... }: {
+    url = "github:qacow37/prismnix";
+    inputs.nixpkgs.follows = "nixpkgs";
+    inputs.home-manager.follows = "home-manager";
+  };
   flake.overlays.prism-launcher = inputs.prism-launcher.overlays.default;
 
   flake.homeModules.prism-launcher =
@@ -180,4 +185,5 @@
         };
       };
     };
+
 }

@@ -1,7 +1,6 @@
 {
   flake.homeModules.gnome =
     { ... }:
-
     {
       dconf.settings = {
         "org/gnome/mutter" = {

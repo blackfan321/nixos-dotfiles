@@ -1,7 +1,6 @@
 {
   flake.homeModules.gnome =
     { lib, ... }:
-
     {
       dconf.settings = {
         "org/gnome/settings-daemon/plugins/color" = {

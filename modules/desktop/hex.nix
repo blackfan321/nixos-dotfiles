@@ -1,4 +1,10 @@
 {
+  flake-file.inputs.hex = { ... }: {
+    url = "github:anomalyco/hex?ref=v3.8.1";
+    inputs.nixpkgs.follows = "nixpkgs";
+    inputs.home-manager.follows = "home-manager";
+  };
+
   flake.homeModules.hex =
     { inputs, ... }:
     {
@@ -33,4 +39,5 @@
         };
       };
     };
+
 }

@@ -5,6 +5,12 @@ let
 in
 
 {
+  flake-file.inputs.cachyos-kernel = { ... }: {
+    url = "github:xddxdd/nix-cachyos-kernel?ref=release";
+    # don't follow nixpkgs to use the cache
+    inputs.flake-parts.follows = "flake-parts";
+  };
+
   flake.overlays.cachyos-kernel = inputs.cachyos-kernel.overlays.pinned;
 
   flake.nixosModules.kyouko =
@@ -86,6 +92,7 @@ in
         networking
         detsys-nix
         nh
+        nvim
         userborn
         resolved
         limine
@@ -115,4 +122,5 @@ in
         xone
       ];
     };
+
 }

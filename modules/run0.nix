@@ -13,8 +13,8 @@
     { ... }:
     {
       programs.zsh.shellAliases = {
+        # remove stupid red background
         run0 = "command run0 --background=";
-        ports = "run0 netstat -tulpn";
       };
     };
 }

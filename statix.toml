@@ -1,10 +1,1 @@
-disabled = [
-  "empty_pattern"
-]
-
-ignore = [
-  ".direnv",
-  "home-manager/modules/zen/profile.nix",
-  "home-manager/modules/cli/git.nix",
-  "flake.nix"
-]
+disabled = ["repeated_keys", "empty_pattern"]

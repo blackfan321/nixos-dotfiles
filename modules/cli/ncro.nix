@@ -1,4 +1,9 @@
 {
+  flake-file.inputs.ncro = { ... }: {
+    url = "github:manic-systems/ncro?ref=v2.4.0";
+    # don't follow nixpkgs — build with ncro's own pinned toolchain
+  };
+
   flake.nixosModules.ncro =
     {
       inputs,

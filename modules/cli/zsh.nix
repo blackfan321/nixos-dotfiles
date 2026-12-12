@@ -43,6 +43,7 @@
         shellAliases = {
           wget = "wget2";
           bc = "bc -lq";
+          ports = "run0 netstat -tulpn";
         };
 
         localVariables = {

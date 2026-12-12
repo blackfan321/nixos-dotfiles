@@ -6,7 +6,6 @@
 
       environment.systemPackages = with pkgs; [
         git
-        vim
         doggo
         wget2
         killall
@@ -34,8 +33,8 @@
       boot = {
         tmp.cleanOnBoot = true;
 
-        # ntfs3 (in-kernel) sucks, use ntfs-3g
         supportedFilesystems = [ "ntfs" ];
+        # use newer nfts in-kernel driver
         blacklistedKernelModules = [ "ntfs3" ];
       };
 

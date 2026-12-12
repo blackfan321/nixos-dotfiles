@@ -1,8 +1,10 @@
 {
-  flake.nixosModules.vlc = { pkgs, ... }: {
-    programs.vlc = {
-      enable = true;
-      package = pkgs.vlc;
+  flake.nixosModules.vlc =
+    { pkgs, ... }:
+    {
+      programs.vlc = {
+        enable = true;
+        package = pkgs.vlc;
+      };
     };
-  };
 }

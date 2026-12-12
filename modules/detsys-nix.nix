@@ -1,4 +1,8 @@
 {
+  flake-file.inputs.detsys-nix = { ... }: {
+    url = "github:DeterminateSystems/nix-src?ref=v3.25.0";
+  };
+
   flake.nixosModules.detsys-nix =
     {
       inputs,

@@ -1,4 +1,9 @@
 {
+  flake-file.inputs.text-extractor-ocr = { ... }: {
+    url = "github:blackfan321/text-extractor-ocr-nix";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
+
   flake.homeModules.gnome =
     {
       pkgs,
@@ -15,7 +20,7 @@
         ]
         ++ [
           inputs.text-extractor-ocr.packages.${system}.text-extractor-ocr
-          inputs.nautilus-open-in-zed.packages.${system}.nautilus-open-in-zed
         ];
     };
+
 }

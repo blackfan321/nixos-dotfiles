@@ -16,6 +16,7 @@ let
     };
 in
 {
+  flake-file.inputs.nixpkgs-patcher.url = "github:gepbird/nixpkgs-patcher";
   flake.nixosConfigurations = builtins.listToAttrs (
     map (name: {
       inherit name;

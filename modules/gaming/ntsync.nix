@@ -1,5 +1,7 @@
 {
-  flake.nixosModules.ntsync = { ... }: {
-    boot.kernelModules = [ "ntsync" ];
-  };
+  flake.nixosModules.ntsync =
+    { ... }:
+    {
+      boot.kernelModules = [ "ntsync" ];
+    };
 }

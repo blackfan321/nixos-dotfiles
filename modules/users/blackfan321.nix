@@ -47,6 +47,7 @@
             commit
             desktop-packages
             direnv
+            express-messenger
             fzf
             gaming-packages
             git
@@ -56,8 +57,12 @@
             jq
             keepassxc
             k8s
+            ktalk
             komikku
+            loop-messenger
             nvim
+            nix-update-git
+            radar
             shortwave
             tealdeer
             zen-browser
