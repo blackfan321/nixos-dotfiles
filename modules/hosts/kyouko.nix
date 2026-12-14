@@ -120,6 +120,7 @@ in
         uutils
         vlc
         xone
+        snx-rs
       ];
     };
 
