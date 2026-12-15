@@ -23,5 +23,10 @@
     {
       services.fprintd.enable = true;
       services.fprintd.enablePam = true;
+
+      # disable USB-autosuspend
+      services.udev.extraRules = ''
+        ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="2541", ATTR{idProduct}=="0236", ATTR{power/control}="on"
+      '';
     };
 }

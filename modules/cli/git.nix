@@ -6,8 +6,6 @@
       ugsk = import "${self}/secrets/git/ugsk.nix";
     in
     {
-      programs.zsh.shellAliases.g = "git";
-
       programs.git = {
         enable = true;
         package = pkgs.gitFull;
