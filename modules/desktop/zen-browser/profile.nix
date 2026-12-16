@@ -13,8 +13,8 @@
             theme.content-element-separation = 3;
             workspaces.continue-where-left-off = true;
           };
-          browser.toolbars.bookmarks.visibility = "never";
-          xpinstall.signatures.required = false;
+          "browser.toolbars.bookmarks.visibility" = "never";
+          "xpinstall.signatures.required" = false;
         };
 
         spacesForce = true;
