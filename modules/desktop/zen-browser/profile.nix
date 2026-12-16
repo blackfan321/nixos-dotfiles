@@ -14,6 +14,7 @@
             workspaces.continue-where-left-off = true;
           };
           browser.toolbars.bookmarks.visibility = "never";
+          xpinstall.signatures.required = false;
         };
 
         spacesForce = true;

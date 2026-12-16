@@ -2,7 +2,7 @@
   flake.homeModules.prism-launcher =
     { pkgs, ... }:
     {
-      programs.prismnix.instances."26.3" = {
+      programs.prismnix.instances."26.4" = {
         config.memory = {
           override = true;
           min = 2048;
@@ -11,12 +11,12 @@
 
         minecraft = {
           enable = true;
-          version = "26.3";
+          version = "26.4";
 
           mod-loader = {
             enable = true;
             loader = "fabric";
-            version = "0.20.0";
+            version = "0.20.1";
           };
 
           shader-loader = {
@@ -27,9 +27,9 @@
               id = "YL57xq9U";
               type = "mod";
               version = {
-                id = "vTN4NRGW";
-                file = "iris-fabric-1.11.7+mc26.3.jar";
-                hash = "sha256-g6tNMBPdVqwFrlA6L1lpaJEQAcTvPYLFnFx55kw03Zg=";
+                id = "ZPKMScvh";
+                file = "iris-fabric-1.12.4+mc26.4.jar";
+                hash = "sha256-6REKXP9alSnQIr+U42qf3LUx/qMdfGRxR6SA7UDuvEU=";
               };
             };
           };
@@ -40,9 +40,9 @@
               id = "P7dR8mSH";
               type = "mod";
               version = {
-                id = "LEklt8GT";
-                file = "fabric-api-0.164.0+26.3.jar";
-                hash = "sha256-WnUZhxWlCoZ4dlhhewO5famTbTLfBIlnSMEhNbpwneM=";
+                id = "7GNp109z";
+                file = "fabric-api-0.169.4+26.4.jar";
+                hash = "sha256-eJ6utIPcR+smlGVQ499nXEQFHZL3xdFlilhenF/MKac=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -50,9 +50,9 @@
               id = "AANobbMI";
               type = "mod";
               version = {
-                id = "bAZQdGpg";
-                file = "sodium-fabric-0.9.2+mc26.3.jar";
-                hash = "sha256-h6W7Offm5BEG538SL4L8k/nTvAtuvLdGsxQXKkRqKHo=";
+                id = "Q5eO2uNw";
+                file = "sodium-fabric-0.9.4+mc26.4.jar";
+                hash = "sha256-vAun7oI7g7FBBk18xqbErRw2RnXKkATQv6Odyz4QBM4=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -60,9 +60,9 @@
               id = "gvQqBUqZ";
               type = "mod";
               version = {
-                id = "xS0Q8LSi";
-                file = "lithium-fabric-0.26.2+mc26.3.jar";
-                hash = "sha256-C+Wxfvn26SRM0HsksidVOnOuwM+TFYzygJnzCUwWfxs=";
+                id = "TeGISspc";
+                file = "lithium-fabric-0.27.0+mc26.4.jar";
+                hash = "sha256-IqmmPZ32U+jJ78sZf3yBbpJRCdy1qE1pXuf0QA9Enh8=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -80,9 +80,9 @@
               id = "aC3cM3Vq";
               type = "mod";
               version = {
-                id = "LeMuMhLv";
-                file = "MouseTweaks-fabric-mc26.3-2.31.jar";
-                hash = "sha256-f6Nd9WjIcMRf0UTcmlQTlFne2CNhXdoyvAnZAlgx5lU=";
+                id = "pzdze2tj";
+                file = "MouseTweaks-fabric-mc26.4-2.32.jar";
+                hash = "sha256-eb3XZdm+MGneAjE3LP6+NfPjF5AdBBYAqR6OS7+ytio=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -90,9 +90,9 @@
               id = "x9ISUf1U";
               type = "mod";
               version = {
-                id = "tBPcVWlJ";
-                file = "fishingrodfix-26.3-v0.6.jar";
-                hash = "sha256-UgmIHkq8JH1QPv/y/c1yhwvFXY8HPdKaJPmQli944U0=";
+                id = "WP0DNEPl";
+                file = "fishingrodfix-26.4-v0.7.jar";
+                hash = "sha256-jlU7sru1MYoFckjaePZsQ0rYqrLirzMpCd7FHRKfoDY=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -100,9 +100,9 @@
               id = "Ps1zyz6x";
               type = "mod";
               version = {
-                id = "g4eqNSKd";
-                file = "ScalableLux-fabric-mc26.3-0.3.0-alpha.0.6-all.jar";
-                hash = "sha256-6RN6BP3vyk/R9HQKs9xhlLXqfBVFbGaRN2uRAFOFOik=";
+                id = "819FoL1q";
+                file = "ScalableLux-fabric-mc26.4-0.3.0-alpha.0.10-all.jar";
+                hash = "sha256-/GcLhtMgYbqPoW8t63ZJPptXdfZuPrutoHw5XVT92+E=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -110,9 +110,9 @@
               id = "nvQzSEkH";
               type = "mod";
               version = {
-                id = "71CTWqdE";
-                file = "Jade-mc26.3-Fabric-26.3.5.jar";
-                hash = "sha256-SJnWxgr6KvhZs6fggk0O9rQE8mRY+DHj2Hf6o2vprxw=";
+                id = "kLlEF7fh";
+                file = "Jade-mc26.4-Fabric-26.4.2.jar";
+                hash = "sha256-K1D+2IkbMrcc2moGKubQsyj2UDktLfiYYHJjf0xDxSI=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -120,9 +120,9 @@
               id = "rcTfTZr3";
               type = "mod";
               version = {
-                id = "UUNiN7Tm";
-                file = "PresenceFootsteps-1.14.0+26.3.jar";
-                hash = "sha256-7vvOCNPaW2/Pe0f+M2h3KY+fT5hYfTUTdceFLlZliHM=";
+                id = "aJZyhTdm";
+                file = "PresenceFootsteps-1.15.0+26.4.jar";
+                hash = "sha256-qLwGcAld2VmgCE9t8L+Q1g7K6kCEz6IZAdBtMRmvN+0=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -130,9 +130,9 @@
               id = "HVnmMxH1";
               type = "shader";
               version = {
-                id = "Bqen1mJX";
-                file = "ComplementaryReimagined_r5.9.3.zip";
-                hash = "sha256-/tbIeecyz3/HvGVw67He9DI1qn6W9ihZ+9vb+gtISzg=";
+                id = "fokAwHpM";
+                file = "ComplementaryReimagined_r5.10.1.zip";
+                hash = "sha256-9ARAkWUVzhfOUfhql0s/y/QLKad2E4qy0x06KmzFqSg=";
               };
             })
           ];
