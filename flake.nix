@@ -42,14 +42,14 @@
       inputs.flake-parts.follows = "flake-parts";
     };
     express-messenger = {
-      url = "github:blackfan321/express-messenger-nix?ref=3.79.80";
+      url = "github:blackfan321/express-messenger-nix?ref=3.79.85";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-parts.follows = "flake-parts";
       inputs.git-hooks.follows = "git-hooks";
       inputs.import-tree.follows = "import-tree";
     };
     hex = {
-      url = "github:anomalyco/hex?ref=v3.8.1";
+      url = "github:anomalyco/hex?ref=v3.9.1";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
