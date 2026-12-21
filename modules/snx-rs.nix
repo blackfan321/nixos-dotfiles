@@ -60,9 +60,7 @@
         wants = [ "network-online.target" ];
         wantedBy = [ "multi-user.target" ];
         serviceConfig = {
-          # -l debug: демон в command mode не читает snx-rs.conf, уровень только через CLI.
-          # Убрать, когда разберёмся с коннектом.
-          ExecStart = "${pkgs.snx-rs}/bin/snx-rs -m command -l debug";
+          ExecStart = "${pkgs.snx-rs}/bin/snx-rs -m command";
           Type = "simple";
           Restart = "on-failure";
         };

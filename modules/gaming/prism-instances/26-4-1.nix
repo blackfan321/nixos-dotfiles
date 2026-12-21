@@ -2,7 +2,7 @@
   flake.homeModules.prism-launcher =
     { pkgs, ... }:
     {
-      programs.prismnix.instances."26.4" = {
+      programs.prismnix.instances."26.4.1" = {
         config.memory = {
           override = true;
           min = 2048;
@@ -11,7 +11,7 @@
 
         minecraft = {
           enable = true;
-          version = "26.4";
+          version = "26.4.1";
 
           mod-loader = {
             enable = true;
@@ -27,9 +27,9 @@
               id = "YL57xq9U";
               type = "mod";
               version = {
-                id = "ZPKMScvh";
-                file = "iris-fabric-1.12.4+mc26.4.jar";
-                hash = "sha256-6REKXP9alSnQIr+U42qf3LUx/qMdfGRxR6SA7UDuvEU=";
+                id = "nBF8yX1c";
+                file = "iris-fabric-1.12.5+mc26.4.1.jar";
+                hash = "sha256-hrG8HBjR6kHSp1KjXsHxtL8vwPXJV/2liVuh/MJH9R0=";
               };
             };
           };
@@ -40,9 +40,9 @@
               id = "P7dR8mSH";
               type = "mod";
               version = {
-                id = "7GNp109z";
-                file = "fabric-api-0.169.4+26.4.jar";
-                hash = "sha256-eJ6utIPcR+smlGVQ499nXEQFHZL3xdFlilhenF/MKac=";
+                id = "ePTbzLyF";
+                file = "fabric-api-0.170.0+26.4.1.jar";
+                hash = "sha256-ZJ3xkFbaEZ/qdWFbkuwtM5mMPOwjxRnAx8f+saMLmvE=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -60,9 +60,9 @@
               id = "gvQqBUqZ";
               type = "mod";
               version = {
-                id = "TeGISspc";
-                file = "lithium-fabric-0.27.0+mc26.4.jar";
-                hash = "sha256-IqmmPZ32U+jJ78sZf3yBbpJRCdy1qE1pXuf0QA9Enh8=";
+                id = "8yeb3Imo";
+                file = "lithium-fabric-0.27.1+mc26.4.jar";
+                hash = "sha256-usw52JInbuQdmTbx62sZKnxHu0MP817vocxrBdJw6Sc=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -86,23 +86,48 @@
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
-              name = "fishing-rod-fix";
-              id = "x9ISUf1U";
+              name = "appleskin";
+              id = "EsAfCjCV";
               type = "mod";
               version = {
-                id = "WP0DNEPl";
-                file = "fishingrodfix-26.4-v0.7.jar";
-                hash = "sha256-jlU7sru1MYoFckjaePZsQ0rYqrLirzMpCd7FHRKfoDY=";
+                id = "isur8gjV";
+                file = "appleskin-fabric-mc26.4-3.0.10.jar";
+                hash = "sha256-NzrRW5ohtpYfY3yCUTn55QsnJgiLB/dbijNFDc38c3w=";
               };
             })
+            (pkgs.prismnix.mkModrinthPkg {
+              name = "entity-culling";
+              id = "NNAgCjsB";
+              type = "mod";
+              version = {
+                id = "kPeEL9g4";
+                file = "entityculling-fabric-1.12.3-mc26.4.jar";
+                hash = "sha256-zkCrjPQUICXp/Pyzfj4fHWYQFzya2KL6EunKcUZ8CbQ=";
+              };
+            })
+            # mod-menu 22.0.0-rc.3 — RC, но мод безобидный (UI-меню). Стабильный релиз под 26.4.1
+            # пока не вышел (последний release 20.0.5 — под 26.2). Заменить на стабильный, когда появится.
+            (pkgs.prismnix.mkModrinthPkg {
+              name = "mod-menu";
+              id = "mOgUt4GM";
+              type = "mod";
+              version = {
+                id = "YGfRZrvk";
+                file = "modmenu-22.0.0-rc.3.jar";
+                hash = "sha256-MH+9RpxQcsx+091y49OSt/YlGXJy2SJmzd6njUCt/8I=";
+              };
+            })
+            # fishing-rod-fix: под 26.4.1 сборки нет (последняя — 26.4-v0.7, id WP0DNEPl,
+            # файл fishingrodfix-26.4-v0.7.jar, sha256-jlU7sru1MYoFckjaePZsQ0rYqrLirzMpCd7FHRKfoDY=).
+            # Раскомментировать, когда автор выпустит билд под 26.4.1.
             (pkgs.prismnix.mkModrinthPkg {
               name = "scalablelux";
               id = "Ps1zyz6x";
               type = "mod";
               version = {
-                id = "819FoL1q";
-                file = "ScalableLux-fabric-mc26.4-0.3.0-alpha.0.10-all.jar";
-                hash = "sha256-/GcLhtMgYbqPoW8t63ZJPptXdfZuPrutoHw5XVT92+E=";
+                id = "L9ECf5wf";
+                file = "ScalableLux-fabric-mc26.4.1-0.3.0-alpha.0.11-all.jar";
+                hash = "sha256-w1QLCwXDkt0CDB8GCMQGFrZ+zCRPNbFYX5ElLSnSyWw=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
@@ -110,9 +135,9 @@
               id = "nvQzSEkH";
               type = "mod";
               version = {
-                id = "kLlEF7fh";
-                file = "Jade-mc26.4-Fabric-26.4.2.jar";
-                hash = "sha256-K1D+2IkbMrcc2moGKubQsyj2UDktLfiYYHJjf0xDxSI=";
+                id = "cyoM09gp";
+                file = "Jade-mc26.4-Fabric-26.4.3.jar";
+                hash = "sha256-hmvHSu5S6ol6IKB6BXnXGtGpjxH9U+pxS537dl2MKcw=";
               };
             })
             (pkgs.prismnix.mkModrinthPkg {
