@@ -56,13 +56,13 @@
             hex
             jq
             keepassxc
-            k8s
+            # k8s
             ktalk
             komikku
             loop-messenger
             nvim
             nix-update-git
-            radar
+            # radar
             shortwave
             tealdeer
             zen-browser
@@ -71,7 +71,7 @@
             uv
             mangohud
             sps
-            sofka
+            # sofka
             podman
             zed
             vesktop

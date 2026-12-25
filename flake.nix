@@ -72,7 +72,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     ncro = {
-      url = "github:manic-systems/ncro?ref=v2.4.0";
+      url = "github:manic-systems/ncro?ref=v2.5.0";
     };
     nix-index-database = {
       url = "github:nix-community/nix-index-database";

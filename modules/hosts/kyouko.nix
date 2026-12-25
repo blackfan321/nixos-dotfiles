@@ -35,7 +35,24 @@ in
       };
 
       boot = {
-        kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto-zen4;
+        # xone: medusalix 0.5.8 ломается на 7.4 — пин на форк dlundqvist
+        kernelPackages =
+          let
+            kp = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto-zen4;
+          in
+          kp.extend (
+            _final: prev: {
+              xone = prev.xone.overrideAttrs (_old: {
+                name = "xone-0.6.0";
+                src = pkgs.fetchFromGitHub {
+                  owner = "dlundqvist";
+                  repo = "xone";
+                  rev = "a8da16a3e1f90266c32b3fc35326a1ffb00ad6fe";
+                  hash = "sha256-arvxHaUL+yWB49eBUOlB4JUhpAFCTSdx5QsLqLl7VkY=";
+                };
+              });
+            }
+          );
 
         kernel.sysctl."vm.max_map_count" = 262144;
 
