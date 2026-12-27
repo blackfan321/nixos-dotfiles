@@ -34,7 +34,7 @@
           package = pkgs.steam;
 
           extraCompatPackages = with pkgs; [
-            GE-Proton11-19
+            GE-Proton11-20
           ];
 
           protontricks = {
@@ -58,7 +58,7 @@
         programs.steam.config = {
           enable = true;
           onSteamRunning = "close";
-          defaultCompatTool = "GE-Proton11-19";
+          defaultCompatTool = "GE-Proton11-20";
 
           apps = config.steamConfig.apps;
         };
