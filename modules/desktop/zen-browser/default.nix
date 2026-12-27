@@ -4,6 +4,7 @@
     inputs.nixpkgs.follows = "nixpkgs";
     inputs.home-manager.follows = "home-manager";
   };
+
   flake.homeModules."zen-browser" =
     { inputs, ... }:
     {
