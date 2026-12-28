@@ -95,16 +95,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1797456318,
-        "narHash": "sha256-Wluz+gsHJzbINuKI34fFIyQvF53CTgx5xtzaikjReNY=",
+        "lastModified": 1798175990,
+        "narHash": "sha256-m3h2OHuqOA8o52+Y7kO6LwNOfxXeMH8VpFAQsoKo5GI=",
         "owner": "blackfan321",
         "repo": "express-messenger-nix",
-        "rev": "85e42dab445f9de5d0033fe209ae390373afb724",
+        "rev": "feecd893dc4c1ebe34481fab424681d09dfa722a",
         "type": "github"
       },
       "original": {
         "owner": "blackfan321",
-        "ref": "3.79.85",
+        "ref": "3.80.72",
         "repo": "express-messenger-nix",
         "type": "github"
       }
@@ -533,16 +533,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1788533371,
-        "narHash": "sha256-HZVoM2allyz79kCAQEcvAyPKJghk3NGqlmxokiBS7+I=",
+        "lastModified": 1798437443,
+        "narHash": "sha256-2aE6xJOwRbiaLiftwsTj/z627JipnsRQuc0/3N6mcdE=",
         "owner": "yuxqiu",
         "repo": "nix-update-git",
-        "rev": "9d6b8ee4d453b8484e234c287f4349efadedeccf",
+        "rev": "7c9012dadd7dac24f96f935b2f23b505b00a1f1c",
         "type": "github"
       },
       "original": {
         "owner": "yuxqiu",
-        "ref": "v0.7.0",
+        "ref": "v0.7.1",
         "repo": "nix-update-git",
         "type": "github"
       }

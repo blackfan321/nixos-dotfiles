@@ -42,7 +42,7 @@
       inputs.flake-parts.follows = "flake-parts";
     };
     express-messenger = {
-      url = "github:blackfan321/express-messenger-nix?ref=3.79.85";
+      url = "github:blackfan321/express-messenger-nix?ref=3.80.72";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.flake-parts.follows = "flake-parts";
       inputs.git-hooks.follows = "git-hooks";
@@ -79,7 +79,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-update-git = {
-      url = "github:yuxqiu/nix-update-git?ref=v0.7.0";
+      url = "github:yuxqiu/nix-update-git?ref=v0.7.1";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     prism-launcher = {

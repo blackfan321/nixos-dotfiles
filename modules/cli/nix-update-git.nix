@@ -1,12 +1,14 @@
 {
   flake-file.inputs.nix-update-git = {...}: {
-    url = "github:yuxqiu/nix-update-git?ref=v0.7.0";
+    url = "github:yuxqiu/nix-update-git?ref=v0.7.1";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
   flake.homeModules.nix-update-git =
-    { inputs, system, ... }:
+    { inputs, ... }:
     {
-      home.packages = [ inputs.nix-update-git.packages.${system}.nix-update-git ];
+      imports = [ inputs.nix-update-git.homeManagerModules.default ];
+
+      programs.nix-update-git.enable = true;
     };
 }

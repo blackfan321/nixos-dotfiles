@@ -24,7 +24,7 @@ update:
 
 [group('flake')]
 check-for-releases:
-    nix-update-git --update flake.nix
+    nix-update-git flake.nix
 
 [group('flake')]
 generate-flake:
