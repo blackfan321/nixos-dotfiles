@@ -95,14 +95,6 @@
       inputs.git-hooks.follows = "git-hooks";
       inputs.import-tree.follows = "import-tree";
     };
-    radar = {
-      url = "github:michnicki/radar-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    sofka = {
-      url = "github:nklmilojevic/sofka?ref=v0.44.1";
-      inputs.home-manager.follows = "home-manager";
-    };
     steam-config-nix = {
       url = "github:different-name/steam-config-nix?ref=v0.6.0";
       inputs.nixpkgs.follows = "nixpkgs";

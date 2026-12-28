@@ -1,5 +1,5 @@
 {
-  flake-file.inputs.wfetch = {...}: {
+  flake-file.inputs.wfetch = { ... }: {
     url = "github:iynaix/wfetch";
     # don't follow nixpkgs to use the cache
     inputs.flake-parts.follows = "flake-parts";

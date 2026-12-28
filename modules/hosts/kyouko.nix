@@ -119,7 +119,6 @@ in
         adios
         appimage
         bbr
-        cachix
         fstrim
         fingerprint
         fwupd
@@ -128,7 +127,6 @@ in
         nix-gen
         ntsync
         ncro
-        openvpn
         podman
         run0
         scx

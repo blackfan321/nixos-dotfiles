@@ -3,7 +3,6 @@
     { self, pkgs, ... }:
     let
       personal = import "${self}/secrets/git/personal.nix";
-      ugsk = import "${self}/secrets/git/ugsk.nix";
     in
     {
       programs.git = {
@@ -22,23 +21,10 @@
           signByDefault = true;
           allowedSigners = ''
             ${personal.email} namespaces="git" ${personal.signingKey}
-            ${ugsk.email} namespaces="git" ${ugsk.signingKey}
           '';
         };
 
         includes = [
-          {
-            # Work config
-            condition = "gitdir:~/Projects/UGSK/";
-            contents = {
-              user = {
-                inherit (ugsk) name email signingKey;
-              };
-              core.sshCommand = "ssh -i ~/.ssh/ugsk";
-              http.proxy = "";
-              https.proxy = "";
-            };
-          }
           {
             # gitea.apollo-kitten.space
             condition = "gitdir:~/Projects/Personal/Gitea/";

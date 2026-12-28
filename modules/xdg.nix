@@ -18,7 +18,6 @@
         desktopEntries =
           lib.genAttrs
             [
-              "btop"
               "htop"
               "nvim"
               "vim"

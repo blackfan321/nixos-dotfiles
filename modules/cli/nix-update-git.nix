@@ -1,5 +1,5 @@
 {
-  flake-file.inputs.nix-update-git = {...}: {
+  flake-file.inputs.nix-update-git = { ... }: {
     url = "github:yuxqiu/nix-update-git?ref=v0.7.1";
     inputs.nixpkgs.follows = "nixpkgs";
   };

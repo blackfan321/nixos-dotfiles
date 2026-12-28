@@ -1,19 +1,14 @@
 {
   flake.overlays.snx-rs = _final: prev: {
     snx-rs = prev.snx-rs.overrideAttrs (old: rec {
-      version = "6.9.0";
-      # Фиксит stale TUN/UDP-сокет после остановки туннеля (наш баг «Connected но мёртв»)
-      # + security-фиксы IKEv2/cert-валидации. Референс отката — 6.7.2 (стабильно работал):
-      # version = "6.7.2";
-      #   hash = "sha256-FV3fhUFBag8ShLYLur1SrE9KBd+3mZFxCKYQyh7hMAo=";
-      #   cargoHash = "sha256-NmMKAacMJzoZZkjVwnimm3Jb8mZqVvtv4NPOAnKKMEU=";
+      version = "6.9.1";
       src = prev.fetchFromGitHub {
         owner = "ancwrd1";
         repo = "snx-rs";
         rev = "v${version}";
-        hash = "sha256-usjUrrMX3P/18yFhPtjSZERRfUZj2bwanOoLTSDhBbQ=";
+        hash = "sha256-O8MspfkmoEtduVHc6nM4N1w5oQvhX29AgMtNX6E2qRU=";
       };
-      cargoHash = "sha256-bGp0dScKkGxi/lG9spu8CvuNxH2tkTnW/TcBTuQzdPs=";
+      cargoHash = "sha256-UX7Q8XEGZjFqmhO/VxSQ8slLbXlpwWwzu3wjoaWrLig=";
       doCheck = false;
       nativeBuildInputs = (old.nativeBuildInputs or [ ]) ++ [ prev.makeWrapper ];
       postInstall = (old.postInstall or "") + ''

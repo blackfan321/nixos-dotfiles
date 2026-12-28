@@ -56,13 +56,11 @@
             hex
             jq
             keepassxc
-            # k8s
             ktalk
             komikku
             loop-messenger
             nvim
             nix-update-git
-            # radar
             shortwave
             tealdeer
             zen-browser
@@ -71,7 +69,6 @@
             uv
             mangohud
             sps
-            # sofka
             podman
             zed
             vesktop
@@ -83,6 +80,7 @@
             vintage-story
             prism-launcher
             wfetch
+            opencode
           ];
 
           home = {
