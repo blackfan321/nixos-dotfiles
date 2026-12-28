@@ -9,7 +9,6 @@
         doggo
         wget2
         killall
-        htop
         file
         unzip
         unixtools.netstat

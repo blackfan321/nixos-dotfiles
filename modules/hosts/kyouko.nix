@@ -102,40 +102,39 @@ in
       };
 
       imports = with inputs.self.nixosModules; [
-        base
-        comma
-        home-manager
-        blackfan321
-        networking
-        detsys-nix
-        nh
-        nvim
-        userborn
-        resolved
-        limine
-        gnome
-        zsh
-
         adios
         appimage
+        base
         bbr
-        fstrim
+        blackfan321
+        comma
+        detsys-nix
         fingerprint
+        fstrim
         fwupd
         gamemode
+        gnome
+        home-manager
         keepassxc
-        nix-gen
-        ntsync
+        limine
         ncro
+        networking
+        nh
+        nix-gen
+        nvim
+        ntsync
         podman
+        resolved
         run0
         scx
+        snx-rs
         steam
         throne
         uutils
+        userborn
         vlc
         xone
-        snx-rs
+        zsh
       ];
     };
 

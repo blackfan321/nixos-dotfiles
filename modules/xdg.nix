@@ -1,6 +1,6 @@
 {
   flake.homeModules.xdg =
-    { config, lib, ... }:
+    { config, ... }:
     {
       xdg = {
         enable = true;
@@ -14,28 +14,11 @@
           templates = null;
         };
 
-        # hide useless desktop shortcuts
-        desktopEntries =
-          lib.genAttrs
-            [
-              "htop"
-              "nvim"
-              "vim"
-            ]
-            (name: {
-              inherit name;
-              noDisplay = true;
-            });
-
         configFile."npm/npmrc".text = ''
           prefix=${config.xdg.dataHome}/npm
           cache=${config.xdg.cacheHome}/npm
           init-module=${config.xdg.configHome}/npm/config/npm-init.js
           logs-dir=${config.xdg.stateHome}/npm/logs
-        '';
-
-        dataFile."fzf-marks".text = ''
-          nixos-dotfiles : ${config.home.homeDirectory}/Projects/Personal/nixos-dotfiles
         '';
       };
 

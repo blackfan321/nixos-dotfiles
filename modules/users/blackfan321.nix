@@ -47,40 +47,41 @@
             commit
             desktop-packages
             direnv
+            easyeffects
             express-messenger
             fzf
             gaming-packages
             git
-            run0
             gnome
             hex
+            htop
             jq
             keepassxc
             ktalk
             komikku
             loop-messenger
-            nvim
-            nix-update-git
-            shortwave
-            tealdeer
-            zen-browser
-            xdg
-            zsh
-            uv
             mangohud
-            sps
-            podman
-            zed
-            vesktop
-            remmina
-            ptyxis
+            nix-update-git
+            nvim
             onlyoffice
-            easyeffects
-            steam
-            vintage-story
-            prism-launcher
-            wfetch
             opencode
+            podman
+            prism-launcher
+            ptyxis
+            remmina
+            run0
+            shortwave
+            sps
+            steam
+            tealdeer
+            uv
+            vesktop
+            vintage-story
+            wfetch
+            xdg
+            zed
+            zen-browser
+            zsh
           ];
 
           home = {

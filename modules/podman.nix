@@ -45,8 +45,6 @@
               "quay.io"
               "ghcr.io"
               "gcr.io"
-              "registry.ugsk.ru"
-              "prod-registry.ugsk.ru"
             ];
           };
         };

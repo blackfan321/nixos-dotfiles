@@ -69,5 +69,9 @@
           fi
         '';
       };
+
+      xdg.dataFile."fzf-marks".text = ''
+        nixos-dotfiles : ${config.home.homeDirectory}/Projects/Personal/nixos-dotfiles
+      '';
     };
 }

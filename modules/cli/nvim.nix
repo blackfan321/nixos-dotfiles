@@ -29,5 +29,10 @@
           vim.opt.number = true
         '';
       };
+
+      xdg.desktopEntries.nvim = {
+        name = "nvim";
+        noDisplay = true;
+      };
     };
 }

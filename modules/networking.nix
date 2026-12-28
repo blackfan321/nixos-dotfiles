@@ -1,11 +1,6 @@
 {
   flake.nixosModules.networking =
-    {
-      pkgs,
-      username,
-      self,
-      ...
-    }:
+    { pkgs, username, ... }:
     {
       networking = {
         networkmanager = {
@@ -13,7 +8,7 @@
           package = pkgs.networkmanager;
         };
         # encrypted using git-crypt
-        hosts = import "${self}/secrets/networking-hosts.nix";
+        # hosts = import "${self}/secrets/networking-hosts.nix";
       };
 
       users.extraGroups.networkmanager.members = [ username ];
