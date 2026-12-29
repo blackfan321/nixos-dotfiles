@@ -24,7 +24,12 @@ in
   };
 
   flake.homeModules.sps =
-    { inputs, system, pkgs, ... }:
+    {
+      inputs,
+      system,
+      pkgs,
+      ...
+    }:
     {
       home.packages = [
         inputs.steam-platform-stats.packages.${system}.steam-platform-stats

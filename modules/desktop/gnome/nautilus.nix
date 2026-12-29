@@ -1,5 +1,5 @@
 {
-  flake-file.inputs.nautilus-open-in-zed = {...}: {
+  flake-file.inputs.nautilus-open-in-zed = { ... }: {
     url = "github:hrbtk/nautilus-open-in-zed";
     inputs.nixpkgs.follows = "nixpkgs";
   };

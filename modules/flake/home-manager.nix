@@ -1,14 +1,19 @@
 { lib, mkGnomeLocation, ... }:
 
 {
-  # flake-parts знает не все output'ы — объявляем deferredModule, чтобы
-  # разные файлы могли докидывать куски в один homeModules.<имя>
+  # flake-parts doesn't know all outputs — we declare a deferredModule so
+  # different files can throw pieces into the same homeModules.<name>
   options.flake.homeModules = lib.mkOption {
     type = lib.types.lazyAttrsOf lib.types.deferredModule;
     default = { };
   };
 
   config = {
+    flake-file.inputs.home-manager = { ... }: {
+      url = "github:nix-community/home-manager";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     flake.nixosModules.home-manager =
       {
         inputs,
@@ -29,10 +34,5 @@
           backupFileExtension = "hm-bak";
         };
       };
-
-    flake-file.inputs.home-manager = {
-      url = "github:nix-community/home-manager";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 }

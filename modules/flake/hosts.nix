@@ -1,7 +1,7 @@
 { inputs, username, ... }:
 
-# генератор: каждый hosts/<name>.nix регистрирует nixosModules.<name>,
-# здесь они превращаются в nixosConfigurations
+# generator: each hosts/<name>.nix registers nixosModules.<name>,
+# here they get turned into nixosConfigurations
 
 let
   hosts = [ "kyouko" ];
@@ -16,7 +16,10 @@ let
     };
 in
 {
-  flake-file.inputs.nixpkgs-patcher.url = "github:gepbird/nixpkgs-patcher";
+  flake-file.inputs.nixpkgs-patcher = { ... }: {
+    url = "github:gepbird/nixpkgs-patcher";
+  };
+
   flake.nixosConfigurations = builtins.listToAttrs (
     map (name: {
       inherit name;

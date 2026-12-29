@@ -1,5 +1,5 @@
 {
-  flake-file.inputs.radar = {...}: {
+  flake-file.inputs.radar = { ... }: {
     url = "github:michnicki/radar-nix";
     inputs.nixpkgs.follows = "nixpkgs";
   };
