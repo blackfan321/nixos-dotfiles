@@ -1,5 +1,21 @@
 {
   "nodes": {
+    "advisory-db": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798114045,
+        "narHash": "sha256-iduWiR1FBMTbfYgYkK6YgmjR6wPxLjGLBR7etCSnP8M=",
+        "owner": "rustsec",
+        "repo": "advisory-db",
+        "rev": "bc59f0e1a3b483937cc168f612e1fee83e0216ec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rustsec",
+        "repo": "advisory-db",
+        "type": "github"
+      }
+    },
     "bdwgc": {
       "flake": false,
       "locked": {
@@ -62,6 +78,29 @@
         "ref": "v3.25.0",
         "repo": "nix-src",
         "type": "github"
+      }
+    },
+    "direnvis": {
+      "inputs": {
+        "advisory-db": "advisory-db",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1798228641,
+        "narHash": "sha256-1jRjqlDjbObFp6RoDs59N6H4kufqSlyojheH3t4gLto=",
+        "ref": "refs/tags/v0.1.0",
+        "rev": "fb19b5ae2e9f6fe9bffe4577e1763e55b6e533c0",
+        "revCount": 123,
+        "type": "git",
+        "url": "https://codeberg.org/nouritsu/direnvis"
+      },
+      "original": {
+        "ref": "refs/tags/v0.1.0",
+        "type": "git",
+        "url": "https://codeberg.org/nouritsu/direnvis"
       }
     },
     "express-messenger": {
@@ -699,6 +738,7 @@
       "inputs": {
         "cachyos-kernel": "cachyos-kernel",
         "detsys-nix": "detsys-nix",
+        "direnvis": "direnvis",
         "express-messenger": "express-messenger",
         "flake-file": "flake-file",
         "flake-parts": "flake-parts_2",
@@ -722,6 +762,27 @@
         "text-extractor-ocr": "text-extractor-ocr",
         "wfetch": "wfetch",
         "zen-browser": "zen-browser"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "direnvis",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798101307,
+        "narHash": "sha256-haDRG2CRLc/xHMMx4mXyP+V4gugRZKQ7KT8Dy5EJBPM=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "1d4d0e1bdcafcbabe88c47b106d403765008b47e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
       }
     },
     "steam-config-nix": {

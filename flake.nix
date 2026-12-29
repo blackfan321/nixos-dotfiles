@@ -41,6 +41,10 @@
       url = "github:xddxdd/nix-cachyos-kernel?ref=release";
       inputs.flake-parts.follows = "flake-parts";
     };
+    direnvis = {
+      url = "git+https://codeberg.org/nouritsu/direnvis?ref=refs/tags/v0.1.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     express-messenger = {
       url = "github:blackfan321/express-messenger-nix?ref=3.80.72";
       inputs.nixpkgs.follows = "nixpkgs";
