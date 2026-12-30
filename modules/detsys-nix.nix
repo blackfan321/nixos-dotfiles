@@ -36,5 +36,10 @@
         LimitSTACK = lib.mkOverride 75 "64M";
         TasksMax = lib.mkOverride 75 1048576;
       };
+
+      systemd.services.nix-daemon.environment = {
+        http_proxy = "http://127.0.0.1:2080";
+        https_proxy = "http://127.0.0.1:2080";
+      };
     };
 }
