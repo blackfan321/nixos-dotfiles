@@ -23,8 +23,9 @@ update:
     nix flake update
 
 [group('flake')]
-check-for-releases:
-    nix-update-git flake.nix
+bump-inputs:
+    nix-update-git update --rule flake-file
+    just generate-flake
 
 [group('flake')]
 generate-flake:
