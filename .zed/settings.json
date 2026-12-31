@@ -2,39 +2,58 @@
   "format_on_save": "on",
   "file_scan_exclusions": [
     "**/.git",
-    "**/.svn",
-    "**/.hg",
     "**/.jj",
     "**/CVS",
-    "**/.DS_Store",
     "**/Thumbs.db",
     "**/.classpath",
     "**/.settings",
     "**/.pre-commit-config.yaml",
     "**/nix/store/**",
     "**/result",
-    "**/result-*"
+    "**/result-*",
   ],
   "languages": {
     "Nix": {
-      "language_servers": ["nixd"]
-    }
+      "language_servers": ["nixd"],
+      "formatter": {
+        "external": {
+          "command": "treefmt",
+          "arguments": ["--stdin", "{buffer_path}"],
+        },
+      },
+    },
+    "TOML": {
+      "formatter": {
+        "external": {
+          "command": "treefmt",
+          "arguments": ["--stdin", "{buffer_path}"],
+        },
+      },
+    },
+    "Just": {
+      "formatter": {
+        "external": {
+          "command": "treefmt",
+          "arguments": ["--stdin", "{buffer_path}"],
+        },
+      },
+    },
   },
   "lsp": {
     "nixd": {
       "settings": {
         "formatting": {
-          "command": ["nixfmt"]
+          "command": ["nixfmt"],
         },
         "options": {
           "nixos": {
-            "expr": "(builtins.getFlake (builtins.toString ./.)).nixosConfigurations.nixos.options"
+            "expr": "(builtins.getFlake (builtins.toString ./.)).nixosConfigurations.nixos.options",
           },
           "home-manager": {
-            "expr": "(builtins.getFlake (builtins.toString ./.)).nixosConfigurations.nixos.options.home-manager.users.type.getSubOptions []"
-          }
-        }
-      }
-    }
-  }
+            "expr": "(builtins.getFlake (builtins.toString ./.)).nixosConfigurations.nixos.options.home-manager.users.type.getSubOptions []",
+          },
+        },
+      },
+    },
+  },
 }

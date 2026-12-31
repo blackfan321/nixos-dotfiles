@@ -68,4 +68,4 @@ prek-run:
 cachix-push:
     nix path-info -r /run/current-system \
         | fzf --delimiter='-' --with-nth=2.. \
-        | xargs -r cachix push {{cachix-cache}}
+        | xargs -r cachix push {{ cachix-cache }}

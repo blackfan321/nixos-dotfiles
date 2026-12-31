@@ -5,10 +5,15 @@
       programs.zed-editor = {
         enable = true;
         package = pkgs.zed-editor-fhs;
+        mutableUserSettings = true;
 
         extraPackages = with pkgs; [
           nixd
           just-lsp
+          nixfmt-rs
+          taplo
+          just
+          treefmt
         ];
 
         extensions = [
@@ -19,6 +24,8 @@
         ];
 
         userSettings = {
+          proxy = "http://localhost:2080";
+
           cli_default_open_behavior = "new_window";
           restore_on_startup = "empty_tab";
 
@@ -31,12 +38,8 @@
 
           file_scan_exclusions = [
             "**/.git"
-            "**/.svn"
-            "**/.hg"
             "**/.jj"
             "**/CVS"
-            "**/.DS_Store"
-            "**/Thumbs.db"
             "**/.classpath"
             "**/.settings"
             "**/.pre-commit-config.yaml"
@@ -47,12 +50,8 @@
 
           theme = {
             mode = "dark";
-            light = "Adwaita Light";
+            light = "One Light";
             dark = "One Dark";
-          };
-
-          edit_predictions = {
-            mode = "subtle";
           };
 
           terminal = {
@@ -79,14 +78,15 @@
 
           agent = {
             dock = "right";
+            play_sound_when_agent_done = "always";
           };
 
           agent_servers = {
-            cursor = {
+            opencode = {
               type = "registry";
-            };
-            codex-acp = {
-              type = "registry";
+              default_config_options = {
+                model = "opencode/deepseek-v4.1-flash-free";
+              };
             };
           };
         };

@@ -17,7 +17,11 @@
             enable = true;
             priority = 1;
             package = pkgs.treefmt;
-            settings.formatters = [ pkgs.nixfmt-rs ];
+            settings.formatters = [
+              pkgs.nixfmt-rs
+              pkgs.taplo
+              pkgs.just
+            ];
           };
 
           deadnix = {
