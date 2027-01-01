@@ -47,10 +47,10 @@
         },
         "options": {
           "nixos": {
-            "expr": "(builtins.getFlake (builtins.toString ./.)).nixosConfigurations.nixos.options",
+            "expr": "(builtins.getFlake (builtins.toString ./.)).nixosConfigurations.kyouko.options",
           },
           "home-manager": {
-            "expr": "(builtins.getFlake (builtins.toString ./.)).nixosConfigurations.nixos.options.home-manager.users.type.getSubOptions []",
+            "expr": "(builtins.getFlake (builtins.toString ./.)).nixosConfigurations.kyouko.options.home-manager.users.type.getSubOptions []",
           },
         },
       },
