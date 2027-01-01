@@ -44,8 +44,6 @@
               public_keys = [
                 "blackfan321.cachix.org-1:da/P9ufTkaVQykrqU3J+KJcYYmDn8xJkMNyYZBxcFFo="
                 "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
-                "nkl-sofka.cachix.org-1:hLg9frFNJynrxe7SSBb/p6pbawlpZmG10bw+wLsTufw="
-                "wfetch.cachix.org-1:lFMD3l0uT/M4+WwqUXpmPAm2kvEH5xFGeIld1av0kus="
               ];
             }
             {
